@@ -1,0 +1,17 @@
+{
+  "name": "free-creator-stack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A curated, genuinely free collection of creative tools and ordered workflows for 3D, film & motion, design & illustration, and game development.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-catalog.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
